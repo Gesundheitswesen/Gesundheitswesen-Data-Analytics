@@ -97,28 +97,5 @@ CREATE STORAGE INTEGRATION IF NOT EXISTS S3_GESUNDHEIT_NEU
 
 
 
-
-    -------------------------------
-    -- 04 API_Intagration
-    USE ROLE ACCOUNTADMIN;
- 
-    CREATE API INTEGRATION GESUNDHEIT_GIT_INTEGRATION
-    
-        API_PROVIDER = git_https_api
-    
-        API_ALLOWED_PREFIXES = (
-    
-            'https://github.com/Gesundheitswesen/'
-    
-        )
-    
-        API_USER_AUTHENTICATION = (
-    
-            TYPE = SNOWFLAKE_GITHUB_APP
-    
-        )
-    
-        ENABLED = TRUE
-
  
     
