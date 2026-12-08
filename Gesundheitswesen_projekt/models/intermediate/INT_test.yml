@@ -1,0 +1,41 @@
+version: 2
+
+models:
+
+  - name: INT_Todesfall
+    columns:
+    - name: Jahr 
+      tests:
+        - relationships:
+                to: ref('Stg_Bevoelkerung')
+                field: Jahr
+
+
+    - name: GESCHLECHTSCODE
+      tests:
+        - relationships:
+                to: ref('Stg_Bevoelkerung')
+                field: GESCHLECHTSCODE
+
+
+    - name: ALTER_ID
+      tests:
+        - relationships:
+                to: ref('Stg_Bevoelkerung')
+                field: ALTER_ID
+
+    
+        
+
+       
+
+
+        
+    
+    
+    
+    
+    
+ 
+    
+    

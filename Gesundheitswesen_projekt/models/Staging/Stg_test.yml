@@ -1,0 +1,229 @@
+version: 2
+
+models:
+
+  - name: Stg_Bevoelkerung
+    columns:
+    - name: Bevoelkerung_ID
+      tests:
+        - unique
+        - not_null
+      
+    - name: Region_ID
+      tests:
+        - not_null
+
+    - name: Quell_Regionscode
+      tests:
+        - not_null
+    
+    - name: Jahr
+      tests:
+        - not_null
+
+    - name: Geschlechtscode
+      tests:
+        - not_null
+        - accepted_values:
+            values: ['M', 'F']
+
+    - name: Anzahl
+      tests:
+        - not_null
+        
+    - name: Alter_ID
+      tests:
+        - not_null
+
+  
+    
+  - name: Stg_Regionen
+    columns: 
+    - name: REGION_ID
+      tests:
+        - unique
+        - not_null
+    
+    - name: REGIONNAME
+      tests:
+        - unique
+        - not_null
+
+
+      
+  - name: Stg_GESUNDHEITSAUSGABEN
+    columns:
+      - name: REGION_ID
+        tests:
+        - not_null
+      
+      - name: JAHR
+        tests:
+         - not_null
+
+
+        
+  - name: Stg_KH_PERSONAL
+    columns:
+      - name: Jahr
+        tests:
+        - not_null
+        - unique
+      
+      - name: PERSONAL_GESAMT
+        tests:
+         - not_null
+
+      - name: HAUPTAMTLICHE_AERZTE
+        tests:
+        - not_null
+
+      - name: NICHTAERZTLICHES_PERSONAL
+        tests:
+        - not_null
+
+      - name: PFLEGEDIENST
+        tests:
+        - not_null
+
+      - name: PERSONAL_AUSBILDUNG_SCHUELER_REST
+        tests:
+        - not_null
+        
+
+  - name: Stg_INDIKATOREN
+    columns:
+      - name: INDIKATOR_ID
+        tests:
+        - not_null
+        - unique
+        
+      - name: INDIKATORNAME
+        tests:
+        - not_null
+        
+  
+    
+  - name: Stg_EINRICHTUNGSKOSTEN
+    columns:
+      - name: Region_ID
+        tests:
+        - not_null
+        
+      - name: Jahr
+        tests:
+        - not_null
+
+      - name: Geschlechtscode
+        tests:
+        - not_null
+        - accepted_values:
+            values: ['M', 'F']
+
+      - name: Einrichtung_Gruppe_ID
+        tests:
+        - not_null
+
+      - name: Einrichtungs_Untergruppe_ID
+        tests:
+        - not_null
+
+      - name: Kosten_Mio_EUR
+        tests:
+        - not_null
+
+    
+
+  - name: Stg_KRANKHEITSKOSTEN
+    columns:
+      - name: ALTER_ID 
+        tests:
+        - not_null
+
+      - name: GESCHLECHTSCODE 
+        tests:
+          - not_null
+        
+      - name: Jahr
+        tests:
+        - not_null
+
+      - name: KRANKHEIT_Gruppe_ID
+        tests:
+        - not_null
+
+
+      - name: KRANKHEIT_Untergruppe_ID
+        tests:
+        - not_null
+
+      - name: KOSTEN_MIO_EUR 
+        tests:
+        - not_null
+
+
+
+  - name: Stg_MAPPING_TODESFALL
+    columns:
+      - name: Krankheit_Gruppe_ID
+        tests:
+        - not_null
+        - unique
+
+      - name: Todesursache_ID
+        tests:
+          - not_null
+          - unique
+    
+
+
+
+  - name: Stg_KRANKHEITEN
+    columns: 
+    - name: Krankheit_Untergruppe_ID
+      tests:
+      - unique
+      - not_null
+
+    - name: Krankheit_Gruppe_ID
+      tests:
+      - not_null
+
+    
+
+
+  - name: Stg_TODESFALL
+    columns:
+    - name: Region_ID
+      tests:
+      - not_null
+
+    - name: Jahr
+      tests:
+      - not_null
+
+    - name: Geschlechtscode
+      tests:
+      - not_null
+
+    - name: Krankheit_Gruppe_ID
+      tests:
+      - not_null
+
+    - name: Todesursache_ID
+      tests:
+      - not_null
+
+    - name: Anzahl_der_Gestorbenen
+      tests:
+      - not_null
+     
+      
+
+    - name: Alter_ID
+      tests: 
+      - not_null
+
+     
+    
+      

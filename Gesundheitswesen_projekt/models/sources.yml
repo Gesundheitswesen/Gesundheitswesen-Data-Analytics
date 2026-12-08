@@ -1,0 +1,23 @@
+version: 2
+sources:
+  - name: AWS
+    database: Gesundheit_DB
+    schema: RAW
+    tables:
+      - name: BEVOELKERUNG_KREIS_ALTER
+      - name: DIM_ALTER
+      - name: DIM_EINRICHTUNG
+      - name: DIM_GESCHLECHT
+      - name: DIM_KRANKHEIT
+      - name: DIM_REGION
+      - name: FACT_GESUNDHEITSAUSGABEN
+      - name: FACT_KH_PERSONAL
+      - name: INDIKATOREN
+      - name: INDIKATORWERTE
+      - name: KOSTEN_EINRICHTUNGEN
+      - name: KRANKENHAUS
+      - name: KRANKHEITSKOSTEN
+      - name: MAPPING_TODESFALL
+      - name: TODESFALL
+
+

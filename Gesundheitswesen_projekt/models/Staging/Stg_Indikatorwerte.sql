@@ -1,0 +1,8 @@
+SELECT
+    WERT_ID, 
+    INDIKATOR_ID, 
+    REGION_ID, 
+    JAHR, 
+    GESCHLECHTSCODE, 
+    WERT
+FROM {{source('AWS','INDIKATORWERTE')}}
