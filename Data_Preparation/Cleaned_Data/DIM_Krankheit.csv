@@ -1,0 +1,86 @@
+﻿Krankheitsbezeichnung;Krankheit_Gruppe_ID;Krankheit_Untergruppe_ID
+Infektiöse Darmkrankheiten;A00-B99;A00-A09
+Tuberkulose;A00-B99;A15-A19
+Bestimmte infektiöse und parasitäre Krankheiten;A00-B99;A00-B99
+Alle Krankheiten und Folgen äußerer Ursachen;A00-T98;A00-T98
+Sonstige bakterielle Krankheiten;A00-B99;A30-A49
+Virusinfektionen des Zentralnervensystems;A00-B99;A80-A89
+Chronische Virushepatitis;A00-B99;B15-B19
+HIV-Krankheit;A00-B99;B20-B24
+Mykosen;A00-B99;B35-B49
+Bösartige Neubildungen der Verdauungsorgane;C00-D48;C00-C97
+Gutartige Neubildungen;C00-D48;D10-D36
+Neubildungen;C00-D48;C00-D48
+Krankheiten des Blutes;D50-D90;D50-D90
+Krankheiten der Schilddrüse;E00-E90;E00-E07
+Diabetes mellitus;E00-E90;E10-E14
+Endokrine, Ernährungs- und Stoffwechselkrankheiten;E00-E90;E00-E90
+Adipositas und sonstige Überernährung;E00-E90;E65-E68
+Organische, einschl. symptomat. psych. Störungen;F00-F99;F00-F09
+Psych. u. Verhaltensstörungen d.psychotrope Subst.;F00-F99;F10-F19
+Psychische und Verhaltensstörungen;F00-F99;F00-F99
+Schizophrenie;F00-F99;F20-F29
+Depression;F00-F99;F30-F39
+Phobische und andere Angststörungen;F00-F99;F40-F48
+Essstörungen;F00-F99;F50-F59
+Persönlichkeits- und Verhaltensstörungen;F00-F99;F60-F69
+Extrapyramidale Krankheiten und Bewegungsstörungen;G00-G99;G20-G26
+Krankheiten des Nervensystems;G00-G99;G00-G99
+Sonst. degenerative Krankheiten des Nervensystems;G00-G99;G30-G32
+Epilepsie;G00-G99;G40-G47
+Zerebrale Lähmung und sonstige Lähmungssyndrome;G00-G99;G80-G83
+Glaukom;H00-H99;H40-H42
+Krankheiten des Auges und der Augenanhangsgebilde;H00-H99;H00-H59
+Blindheit und Sehbeeinträchtigung;H00-H99;H53-H54
+Hörverlust;H00-H99;H90-H95
+Krankheiten des Ohres und des Warzenfortsatzes;H00-H99;H60-H95
+Ischämische Herzkrankheiten;I00-I99;I20-I25
+Krankheiten des Kreislaufsystems;I00-I99;I00-I99
+Herzinsuffizienz;I00-I99;I30-I52
+Hypertonie (Hochdruckkrankheit);I00-I99;I10-I15
+Subarachnoidalblutung und intrazerebrale Blutung;I00-I99;I60-I69
+Kh. d.Venen,Lymphgefäße.u.Lymphknoten.,ao.n.klass.;I00-I99;I80-I89
+Akute Infektionen der oberen Atemwege;J00-J99;J00-J06
+Grippe;J00-J99;J09-J18
+Krankheiten des Atmungssystems;J00-J99;J00-J99
+Sonstige akute Infektionen der unteren Atemwege;J00-J99;J20-J22
+Asthma;J00-J99;J40-J47
+Zahnkaries;K00-K93;K00-K14
+Kh. des Ösophagus, des Magens und des Duodenums;K00-K93;K20-K31
+Krankheiten des Verdauungssystems;K00-K93;K00-K93
+Hernien;K00-K93;K40-K46
+Crohn-Krankheit (Morbus Crohn);K00-K93;K50-K52
+Krankheiten der Leber;K00-K93;K70-K77
+Kh. d. Gallenblase, d. Gallenwege u.d. Pankreas;K00-K93;K80-K87
+Dermatitis und Ekzem;L00-L99;L20-L30
+Krankheiten der Haut und der Unterhaut;L00-L99;L00-L99
+Psoriasis;L00-L99;L40-L42
+Entzündliche Polyarthropathien;M00-M99;M05-M14
+Krankh. d. Muskel-Skelett-Systems u.d.Bindegewebes;M00-M99;M00-M99
+Arthrose;M00-M99;M15-M19
+Sonstige Gelenkkrankheiten;M00-M99;M20-M25
+Spondylose;M00-M99;M45-M54
+Sonstige Krankheiten des Weichteilgewebes;M00-M99;M70-M79
+Osteoporose;M00-M99;M80-M85
+Chronische Nierenkrankheit;N00-N99;N17-N19
+Sonstige Krankheiten des Harnsystems;N00-N99;N30-N39
+Krankheiten der männlichen Genitalorgane;N00-N99;N40-N51
+Entzündliche Krankh. der weiblichen Beckenorgane;N00-N99;N70-N77
+Best. Zustände mit Ursprung i.d Perinatalperiode;P00-P96;P00-P96
+Nichtentzündl. Kh. des weiblichen Genitaltraktes;N00-N99;N80-N98
+Schwangerschaft, Geburt und Wochenbett;O00-O99;O00-O99
+Angeb.Fehlbild.,Deformitäten,Chromosomenanomalien;Q00-Q99;Q00-Q99
+Symptome u.abnorme klin. u.Laborbefunde,ao.n.kl.;R00-R99;R00-R99
+Verletzungen des Kopfes;S00-T98;S00-S09
+Verletzungen und Vergiftungen;S00-T98;S00-T98
+Verletzungen des Thorax;S00-T98;S20-S29
+Verletzungen der Schulter und des Oberarmes;S00-T98;S40-S49
+Verletzungen des Ellenbogens und des Unterarmes;S00-T98;S50-S59
+Verletzungen der Hüfte und des Oberschenkels;S00-T98;S70-S79
+Verletzungen des Knies und des Unterschenkels;S00-T98;S80-S89
+Faktoren,die zur Inanspruchn.d.Gesundheitsw.führen;Z00-Z99;Z00-Z99
+Inanspruchn. Gesundheitswesen, Reproduktionsprobl.;Z00-Z99;Z30-Z39
+Ausgleichsposten;TOTAL_S;TOTAL_S
+Schlüsselnummern für besondere Zwecke;U00-U99;U00-U99
+Krankheiten des Urogenitalsystems;N00-N99;N00-N99
+Äußere Ursachen von Morbidität und Mortalität;V01-Y98;V01-Y98

@@ -1,0 +1,7 @@
+﻿Alter_ID;Altersgruppe;Alter_von;Alter_bis_unter;Sortierung
+A-0-15;unter 15 Jahre;0;15;1
+A-15-30;15 bis unter 30 Jahre;15;30;2
+A-30-45;30 bis unter 45 Jahre;30;45;3
+A-45-65;45 bis unter 65 Jahre;45;65;4
+A-65-85;65 bis unter 85 Jahre;65;85;5
+A-85-00;85 Jahre und mehr;85;;6

@@ -1,0 +1,24 @@
+﻿DIM_Mapping.Krankheit_Gruppe_ID;Custom;Todesursache
+A00-B99;Bestimmte infektiöse und parasitäre Krankheiten;TDU-01
+C00-D48;Neubildungen;TDU-02
+A00-T98;Bestimmte Krankheiten und Verletzungen;TDU-A00-T98
+D50-D90;Krankheiten des Blutes u. der blutbildenden Organe;TDU-03
+E00-E90;Endokrine, Ernährungs- u. Stoffwechselkrankheiten;TDU-04
+F00-F99;Psychische und Verhaltensstörungen;TDU-05
+G00-G99;Krankheiten d. Nervensystems;TDU-06
+I00-I99;Krankheiten des Kreislaufsystems;TDU-07
+J00-J99;Krankheiten des Atmungssystems;TDU-08
+H00-H99;Krankheiten der Sinnesorgane;TDU-H00-H99
+K00-K93;Krankheiten des Verdauungssystems;TDU-09
+L00-L99;Krankheiten der Haut und der Unterhaut;TDU-10
+M00-M99;Krankh. des Muskel-Skelett-Systems u. Bindegewebes;TDU-11
+N00-N99;Krankheiten des Urogenitalsystems;TDU-12
+O00-O99;Schwangerschaft, Geburt und Wochenbett;TDU-13
+P00-P96;Best.Zustände mit Ursprung in der Perinatalperiode;TDU-14
+Q00-Q99;Angeb. Fehlbildungen,Deformitäten,Chromosomenanom.;TDU-15
+R00-R99;Symptome und abnorme klinische und Laborbefunde;TDU-16
+S00-T98;Verletzungen, Vergiftungen und bestimmte andere Folgen äußerer Ursachen;TDU-S00-T98
+Z00-Z99;Faktoren, die den Gesundheitszustand beeinflussen;TDU-Z00-Z99
+TOTAL_S;Ausgleichsposten;TDU-TOTAL_S
+U00-U99;COVID-19;TDU-18
+V01-Y98;Äußere Ursachen von Morbidität und Mortalität;TDU-17

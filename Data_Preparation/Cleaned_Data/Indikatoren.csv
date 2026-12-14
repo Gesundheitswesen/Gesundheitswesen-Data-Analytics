@@ -1,0 +1,11 @@
+﻿Indikator_ID;Indikatorname;Einheit;Datenquelle;Bevoelkerungsbezug
+1;Armutsgefaehrdungsquote_pct;Prozent;Nachhaltigkeit Frau/Mann;Gesamtbevölkerung
+4;Vorzeitige_Sterblichkeit_je100000;je 100.000;Nachhaltigkeit Frau/Mann;Geschlechtsspezifisch
+6;Lebenserwartung_Jahre;Jahre;Nachhaltigkeit Frau/Mann;Geschlechtsspezifisch
+7;Raucherquote_pct;Prozent;Nachhaltigkeit Frau/Mann;Gesamtbevölkerung
+8;Adipositasquote_pct;Prozent;Nachhaltigkeit Frau/Mann;Gesamtbevölkerung
+10;Hoeherqualifizierte_pct;Prozent;Nachhaltigkeit Frau/Mann;Geschlechtsspezifisch
+12;BIP_je_Einwohner_Index2015;Index 2015;Nachhaltigkeit Frau/Mann;Gesamtbevölkerung
+26;PM25_ug_m3;µg/m³;Nachhaltigkeit Frau/Mann;Gesamtbevölkerung
+27;Hausärzte;je 10.000 Einwohner;INKAR;Gesamtbevölkerung
+28;Krankenhausbetten;je 1.000 Einwohner;INKAR;Gesamtbevölkerung

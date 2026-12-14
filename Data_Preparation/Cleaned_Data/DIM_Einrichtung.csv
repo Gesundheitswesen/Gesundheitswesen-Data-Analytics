@@ -1,0 +1,17 @@
+﻿Einrichtungscode;Einrichtung;Gruppe_Code;Gruppe
+GEINR-1;Gesundheitsschutz;GEINR-1;Gesundheitsschutz
+GEINR-21;Arztpraxen;GEINR-2;Ambulante Einrichtungen
+GEINR-22;Zahnarztpraxen;GEINR-2;Ambulante Einrichtungen
+GEINR-23;Praxen sonstiger medizinischer Berufe;GEINR-2;Ambulante Einrichtungen
+GEINR-24;Apotheken;GEINR-2;Ambulante Einrichtungen
+GEINR-25;Gesundheitshandwerk / -einzelhandel;GEINR-2;Ambulante Einrichtungen
+GEINR-26;Ambulante Pflege;GEINR-2;Ambulante Einrichtungen
+GEINR-2_Sonstige;Sonstige – Ambulante Einrichtungen;GEINR-2;Ambulante Einrichtungen
+GEINR-31;Krankenhäuser;GEINR-3;Stationäre / teilstationäre Einrichtungen
+GEINR-32;Vorsorge- / Rehabilitationseinrichtungen;GEINR-3;Stationäre / teilstationäre Einrichtungen
+GEINR-33;Stationäre / teilstationäre Pflege;GEINR-3;Stationäre / teilstationäre Einrichtungen
+GEINR-3_Sonstige;Sonstige – Stationäre / teilstationäre Einrichtungen;GEINR-3;Stationäre / teilstationäre Einrichtungen
+GEINR-4;Rettungsdienste;GEINR-4;Rettungsdienste
+GEINR-5;Private Haushalte;GEINR-5;Private Haushalte
+GEINR-6;Verwaltung und sonstige Einrichtungen;GEINR-6;Verwaltung und sonstige Einrichtungen
+GEINR-7;Sonstige – Insgesamt;GEINR-7;Insgesamt
