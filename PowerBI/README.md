@@ -8,7 +8,7 @@ Visuelle Dokumentation der sechs interaktiven Berichtsseiten zur Analyse des deu
 
 ## 2. Krankheitskosten
 
-![Krankheitskosten](Screenshots/02-%20Krankheitskosten.png)
+![Krankheitskosten](Screenshots/02-%20Krankenheitskosten.png)
 
 ## 3. Mortalität und Todesursachen
 
