@@ -1,24 +1,28 @@
-# Power BI – Gesundheitswesen in Deutschland
+# Power BI – Dashboard-Vorschau
 
-Interaktive Analyse des deutschen Gesundheitswesens im Rahmen unseres Data-Analytics-Abschlussprojekts.
+Visuelle Dokumentation der sechs interaktiven Berichtsseiten zur Analyse des deutschen Gesundheitswesens.
 
-## Dashboard-Übersicht
+## 1. Gesundheitsausgaben
 
-- Gesundheitsausgaben
-- Krankheitskosten
-- Mortalität und Todesursachen
-- Krankenhausversorgung
-- Demografischer Wandel
-- Gesundheitliche Einflussfaktoren
+![Gesundheitsausgaben](01-%20Gesundheitsausgaben.png)
 
-## Technologien
+## 2. Krankheitskosten
 
-Power BI, DAX, Snowflake, dbt und dimensionale Datenmodellierung.
+![Krankheitskosten](02-%20Krankheitskosten.png)
 
-## Ziel
+## 3. Mortalität und Todesursachen
 
-Analyse der zeitlichen Entwicklung, regionaler Unterschiede sowie der Zusammenhänge zwischen Krankheitskosten, Sterblichkeit und Gesundheitsversorgung.
+![Mortalität](03-%20Mortalit%C3%A4t.png)
 
-## Technischer Hinweis
+## 4. Krankenhausversorgung
 
-Der Power-BI-Bericht verwendet eine Liveverbindung zum gemeinsamen semantischen Modell.
+![Krankenhausversorgung](04-%20Krankenhausversorgung.png)
+
+## 5. Demografischer Wandel
+
+![Demografie](05-%20Demografie.png)
+
+## 6. Gesundheitliche Einflussfaktoren
+
+![Einflussfaktoren](06-%20Einflussfaktoren.png)
+
