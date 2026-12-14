@@ -16,7 +16,7 @@ Das Projekt untersucht die Entwicklung der Gesundheitsausgaben, Krankheitskosten
 
 **Zentrale Forschungsfrage:** Wie entwickeln sich Gesundheitsausgaben, Krankheitskosten, Sterblichkeit und medizinische Versorgung in Deutschland, und welche regionalen, demografischen und sozioökonomischen Zusammenhänge lassen sich erkennen?
 
-## Datenarchitektur
+## Datenquellen und Architektur
 
 ```mermaid
 flowchart TD
@@ -42,7 +42,7 @@ flowchart TD
 - Harmonisierung von ICD-10- und TDU-Codes, Altersgruppen und Granularitäten; Vermeidung von Mehrfachzählungen.
 - 31 dbt-Modelle: 15 Staging- und 2 Intermediate-Modelle (Views) sowie 14 Mart-Modelle (Tabellen).
 - Dimensionales Datenmodell (Fact Constellation Schema) mit gemeinsam genutzten Dimensionen: 7 Faktentabellen und 8 Dimensionstabellen in Power BI.
-- 14 von 16 dbt-Tests bestanden; zwei Relationship-Tests in `INT_Todesfall` zeigten Abweichungen bei Bevölkerungsdaten. Regionale Sterberaten werden separat mit DAX berechnet.
+- 14 von 16 dbt-Tests bestanden; zwei Relationship-Tests (`Jahr`, `Alter_ID`) in `INT_Todesfall` schlugen fehl. Regionale Sterberaten werden separat mit DAX auf Basis von `FCT_BEVOELKERUNG` berechnet.
 
 ### Fakten- und Dimensionstabellen
 
@@ -59,7 +59,7 @@ flowchart TD
 
 Die sieben Dimensionen aus dbt wurden in Power BI um eine Datumsdimension ergänzt. Gemeinsame Dimensionen ermöglichen konsistente Filterungen über mehrere Faktentabellen hinweg. Die Spalten der Übersicht stellen keine direkten Tabellenbeziehungen dar.
 
-## Power BI – Dashboards
+## Business Intelligence mit Power BI
 
 | Analysebereich | Schwerpunkt |
 | --- | --- |
@@ -70,9 +70,7 @@ Die sieben Dimensionen aus dbt wurden in Power BI um eine Datumsdimension ergän
 | Demografischer Wandel | Altersstruktur, Pro-Kopf-Kosten und Sterblichkeit ab 65 Jahren |
 | Einflussfaktoren | Lebenserwartung, vorzeitige Sterblichkeit und regionale Zusammenhänge |
 
-![Dashboard – Krankenhausversorgung](PowerBI/Screenshots/04-%20Krankenhausversorgung.png)
-
-[**Alle sechs Dashboards und PBIX-Datei ansehen**](PowerBI/README.md)
+**[Power-BI-Bericht, Dashboard-Vorschauen und PBIX-Download](PowerBI/README.md)**
 
 Der Bericht enthält ein lokales Importmodell und kann in Power BI Desktop unter Windows offline genutzt werden. Für eine Datenaktualisierung ist weiterhin autorisierter Snowflake-Zugriff erforderlich.
 
@@ -89,9 +87,11 @@ Der MAE sank gegenüber der Baseline um rund 56 %. Das Modell schätzt Werte fü
 
 ## Zentrale Ergebnisse
 
-- Gesundheitsausgaben: 538,2 Mrd. € im letzten dargestellten Datenjahr; nominales Wachstum seit 2014: 64,23 %.
-- Herz-Kreislauf-Erkrankungen gehören sowohl zu den kostenintensivsten Krankheitsgruppen als auch zu den häufigsten Todesursachen.
-- Krankenhausversorgung: Die Bettenauslastung sank 2020 auf 67,3 % und stieg bis 2024 auf 72,0 %.
+- **Gesundheitsausgaben:** 538,2 Mrd. € im letzten dargestellten Datenjahr; nominaler Anstieg seit 2014 um 64,23 %.
+- **Krankheitskosten und Mortalität:** Herz-Kreislauf-Erkrankungen zählen sowohl zu den kostenintensivsten Krankheitsgruppen als auch zu den häufigsten Todesursachen.
+- **Krankenhausversorgung:** Die Bettenauslastung sank 2020 auf 67,3 % und stieg bis 2024 auf 72,0 %.
+- **Demografie:** Die höchsten Krankheitskosten pro Kopf entfallen auf die Altersgruppe ab 65 Jahren.
+- **Einflussfaktoren:** Die vorzeitige Sterblichkeit liegt in allen dargestellten Bundesländern bei Männern höher als bei Frauen.
 
 ## Repository und Dokumentation
 
@@ -100,4 +100,6 @@ Der MAE sank gegenüber der Baseline um rund 56 %. Das Modell schätzt Werte fü
 - [PowerBI](PowerBI/) – Bericht und Dashboard-Vorschauen
 - Machine Learning und Projektdokumentation – Notebook, Methodik und weiterführende Ergebnisse
 
-**Methodische Hinweise:** Die Daten unterscheiden sich in Zeitraum, Region und Granularität. Kostenentwicklungen sind nominal. Statistische Zusammenhänge belegen keine Kausalität. Die genaue Definition, Einheit und Altersstandardisierung des ML-Targets sind noch zu überprüfen.
+## Methodische Hinweise
+
+Die Daten unterscheiden sich in Zeitraum, Region und Granularität. Kostenentwicklungen sind nominal. Statistische Zusammenhänge belegen keine Kausalität. Die genaue Definition, Einheit und Altersstandardisierung des ML-Targets sind noch zu überprüfen. Für die Veröffentlichung von Daten und Dateien gelten die Nutzungsbedingungen der Datenquellen und die Freigabe durch das Projektteam. Zugangsdaten und private Schlüssel gehören nicht ins Repository.
