@@ -67,23 +67,6 @@ Die zeitliche und räumliche Abdeckung variiert je nach Datensatz. Detaillierte 
 
 ## Datenarchitektur
 
-Die folgende Abbildung beschreibt die vorgesehene End-to-End-Architektur.
-
-```mermaid
-flowchart TD
-    A["Amtliche Datenquellen<br/>GBE · INKAR"] --> B["Data Preparation<br/>Python · pandas · Power Query"]
-    B --> C["Data Storage<br/>AWS S3"]
-    C --> D["Data Ingestion<br/>Snowflake External Stage"]
-    D --> E["Snowflake Data Warehouse"]
-    subgraph T["dbt Transformation"]
-        F[Staging] --> G[Intermediate] --> H[Marts]
-    end
-    E --> F
-    H --> I["Business Intelligence<br/>Power BI"]
-    H --> J["Machine Learning<br/>Python · scikit-learn"]
-```
-## Datenarchitektur
-
 Die folgende Abbildung veranschaulicht die implementierte
 End-to-End-Datenarchitektur sowie den separaten
 Machine-Learning-Workflow.
