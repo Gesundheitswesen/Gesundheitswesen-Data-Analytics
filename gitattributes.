@@ -1,0 +1,5 @@
+*.sql linguist-detectable=true
+*.py linguist-detectable=true
+*.ipynb linguist-detectable=true
+*.pq linguist-detectable=true
+*.csv linguist-detectable=false
