@@ -128,7 +128,7 @@ gesundheitswesen-data-analytics/
 ├── infrastructure/
 │   ├── aws/                   # S3- und IAM-Konfiguration
 │   └── snowflake/             # SQL-Skripte für Infrastruktur und Datenimport
-├── dbt/
+├── dbt-Model/
 │   ├── models/
 │   │   ├── staging/
 │   │   ├── intermediate/
