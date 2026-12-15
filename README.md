@@ -103,6 +103,7 @@ Der MAE sinkt gegenüber der Baseline um rund 56 %. Das Modell schätzt Werte f�
 - [dbt-Model](dbt-Model/) – SQL-Modelle und Transformationen
 - [PowerBI](PowerBI/) – Bericht und Dashboard-Vorschauen
 - [Machine Learning](Machine_Learning/) – Methodik und Ergebnisse · [Notebook](Machine_Learning/ML_Sterblichkeit_Regression.ipynb)
+- [Projektdokumentation](Dokumentation/) – vollständige Dokumentation des Gesamtprojekts (PDF)
 
 
 ## Methodische Hinweise
