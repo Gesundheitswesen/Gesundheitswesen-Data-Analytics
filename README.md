@@ -96,12 +96,14 @@ Der MAE sinkt gegenüber der Baseline um rund 56 %. Das Modell schätzt Werte f�
 - **Einflussfaktoren:** Die vorzeitige Sterblichkeit liegt in allen dargestellten Bundesländern bei Männern höher als bei Frauen.
 - **Machine Learning:** Die vorzeitige Sterblichkeit eines Kreises hängt vor allem mit dem Anteil der Einwohner ab 65 Jahren und der Arbeitslosenquote zusammen (positiv) sowie mit dem Anteil Hochqualifizierter (negativ). Indikatoren der Gesundheitsversorgung tragen kaum zur Erklärung bei.
 
+
 ## Repository und Dokumentation
 
-- [Data Preparation](Data%20Preparation/) – Datenaufbereitung und bereinigte Daten
+- [Data Preparation](Data_Preparation/) – Datenaufbereitung und bereinigte Daten
 - [dbt-Model](dbt-Model/) – SQL-Modelle und Transformationen
 - [PowerBI](PowerBI/) – Bericht und Dashboard-Vorschauen
-- Machine Learning und Projektdokumentation – Notebook (`ML_Sterblichkeit_Regression.ipynb`), Methodik und weiterführende Ergebnisse
+- [Machine Learning](Machine_Learning/) – Methodik und Ergebnisse · [Notebook](Machine_Learning/ML_Sterblichkeit_Regression.ipynb)
+
 
 ## Methodische Hinweise
 
