@@ -20,7 +20,7 @@ Das Projekt untersucht die Entwicklung der Gesundheitsausgaben, Krankheitskosten
 
 ```mermaid
 flowchart TD
-    A[Destatis / GBE / INKAR] --> B[Excel / Power Query / Python]
+    A[Destatis / GBE / INKAR] --> B[Excel / Power Query]
     B --> C[AWS S3 – CSV]
     C --> D[Snowflake – RAW]
     D --> E[dbt – Staging]
