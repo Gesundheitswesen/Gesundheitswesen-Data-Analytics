@@ -76,14 +76,16 @@ Der Bericht enthält ein lokales Importmodell und kann in Power BI Desktop unter
 
 ## Machine Learning
 
-Ein lineares Regressionsmodell schätzt die vorzeitige Sterblichkeit auf Kreisebene anhand von acht demografischen, sozioökonomischen und versorgungsbezogenen Merkmalen. Datengrundlage: 2.800 Beobachtungen aus 400 Kreisen (2016–2022). Die Evaluation erfolgte mit kreisbasierter Train-Test-Aufteilung und fünffacher gruppenbasierter Cross-Validation.
+Ein lineares Regressionsmodell schätzt die vorzeitige Sterblichkeit auf Kreisebene anhand von acht demografischen, sozioökonomischen und versorgungsbezogenen Merkmalen. Datengrundlage: 2.800 Beobachtungen aus 400 Kreisen (2016–2022, INKAR). Die Aufteilung in Trainings- und Testdaten erfolgte nach Kreisen, um Data Leakage zu vermeiden.
 
-| Modell (Testdaten) | R² | MAE |
+| Modell | R² | MAE |
 | --- | ---: | ---: |
 | Baseline (DummyRegressor) | −0,01 | 0,59 |
-| Lineare Regression | 0,79 | 0,26 |
+| Lineare Regression (Testdaten) | 0,79 | 0,26 |
+| Lineare Regression (5-fache Cross-Validation) | 0,79 ± 0,04 | 0,26 ± 0,02 |
+| Lineare Regression (3-fache Cross-Validation) | 0,79 ± 0,006 | 0,26 ± 0,001 |
 
-Der MAE sank gegenüber der Baseline um rund 56 %. Das Modell schätzt Werte für nicht im Training enthaltene Kreise; es erstellt keine Zukunftsprognose.
+Der MAE sinkt gegenüber der Baseline um rund 56 %. Das Modell schätzt Werte für nicht im Training enthaltene Kreise; es erstellt keine Zukunftsprognose.
 
 ## Zentrale Ergebnisse
 
@@ -92,14 +94,15 @@ Der MAE sank gegenüber der Baseline um rund 56 %. Das Modell schätzt Werte fü
 - **Krankenhausversorgung:** Die Bettenauslastung sank 2020 auf 67,3 % und stieg bis 2024 auf 72,0 %.
 - **Demografie:** Die höchsten Krankheitskosten pro Kopf entfallen auf die Altersgruppe ab 65 Jahren.
 - **Einflussfaktoren:** Die vorzeitige Sterblichkeit liegt in allen dargestellten Bundesländern bei Männern höher als bei Frauen.
+- **Machine Learning:** Die vorzeitige Sterblichkeit eines Kreises hängt vor allem mit dem Anteil der Einwohner ab 65 Jahren und der Arbeitslosenquote zusammen (positiv) sowie mit dem Anteil Hochqualifizierter (negativ). Indikatoren der Gesundheitsversorgung tragen kaum zur Erklärung bei.
 
 ## Repository und Dokumentation
 
-- [Data_Preparation](Data_Preparation/) – Datenaufbereitung und bereinigte Daten
+- [Data Preparation](Data%20Preparation/) – Datenaufbereitung und bereinigte Daten
 - [dbt-Model](dbt-Model/) – SQL-Modelle und Transformationen
 - [PowerBI](PowerBI/) – Bericht und Dashboard-Vorschauen
-- Machine Learning und Projektdokumentation – Notebook, Methodik und weiterführende Ergebnisse
+- Machine Learning und Projektdokumentation – Notebook (`ML_Sterblichkeit_Regression.ipynb`), Methodik und weiterführende Ergebnisse
 
 ## Methodische Hinweise
 
-Die Daten unterscheiden sich in Zeitraum, Region und Granularität. Kostenentwicklungen sind nominal. Statistische Zusammenhänge belegen keine Kausalität. Die genaue Definition, Einheit und Altersstandardisierung des ML-Targets sind noch zu überprüfen. Für die Veröffentlichung von Daten und Dateien gelten die Nutzungsbedingungen der Datenquellen und die Freigabe durch das Projektteam. Zugangsdaten und private Schlüssel gehören nicht ins Repository.
+Die Daten unterscheiden sich in Zeitraum, Region und Granularität. Kostenentwicklungen sind nominal. Statistische Zusammenhänge belegen keine Kausalität. Das ML-Target (vorzeitige Sterblichkeit, INKAR) umfasst Todesfälle im Alter unter 70 Jahren je 1.000 Einwohner unter 70 Jahren und ist nicht altersstandardisiert. In mehreren ostdeutschen Kreisen wird die vorzeitige Sterblichkeit vom Modell unterschätzt. Für die Veröffentlichung von Daten und Dateien gelten die Nutzungsbedingungen der Datenquellen und die Freigabe durch das Projektteam. Zugangsdaten und private Schlüssel gehören nicht ins Repository.
